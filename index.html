@@ -55,5 +55,35 @@
 AHOUNOU</strong>&gt; 2025-2027
     </footer>
   </div>
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      const nom = document.getElementById('nom').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const messageBox = document.getElementById('formMessage');
+      messageBox.style.display = 'none';
+      messageBox.className = 'message';
+
+      if (nom === '' || email === '') {
+        messageBox.textContent = 'Veuillez remplir tous les champs.';
+        messageBox.classList.add('error');
+        messageBox.style.display = 'block';
+        return;
+      }
+
+      const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+      if (!email.match(emailPattern)) {
+        messageBox.textContent = 'Veuillez entrer une adresse email valide.';
+        messageBox.classList.add('error');
+        messageBox.style.display = 'block';
+        return;
+      }
+
+      messageBox.textContent = 'Merci pour votre message, ' + nom + ' !';
+      messageBox.classList.add('success');
+      messageBox.style.display = 'block';
+      this.reset();
+    });
+  </script>
 </body>
 </html>

@@ -38,5 +38,35 @@ $premier_prenom = $prenoms[0] ?? 'Anonyme';
     <footer>Page web faite par &lt;<strong>< AHOUNOU EVRARD strong></footer>
   
   </div>
+  <script>
+    document.getElementById('f').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nom = document.getElementById('nom').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const msgDiv = document.getElementById('msg');
+      msgDiv.style.display = 'none';
+      msgDiv.className = 'message';
+
+      if (!nom || !email) {
+        msgDiv.textContent = 'Veuillez remplir tous les champs.';
+        msgDiv.classList.add('error');
+        msgDiv.style.display = 'block';
+        return;
+      }
+
+      const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+      if (!emailPattern.test(email)) {
+        msgDiv.textContent = 'Veuillez entrer une adresse email valide.';
+        msgDiv.classList.add('error');
+        msgDiv.style.display = 'block';
+        return;
+      }
+
+      msgDiv.textContent = 'Merci ' + nom + ', votre formulaire a été soumis avec succès !';
+      msgDiv.classList.add('success');
+      msgDiv.style.display = 'block';
+      this.reset();
+    });
+  </script>
 </body>
 </html>
