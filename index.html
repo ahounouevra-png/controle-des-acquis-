@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <title>site web EVRARD</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;margin:0;padding:20px;background:#ffffff60;}
+    .page-frame{min-height:200vh;border:6px solid #d9a400;padding:16px;box-sizing:border-box;}
+    header{background:#ffd966;padding:12px;margin-bottom:16px;}
+    nav{background:#1f78b4;color:#ffffff6d;padding:10px;text-align:center;border-radius:6px;}
+    nav a{color:#ffffffc1;margin:0 12px;text-decoration:none;font-weight:600;}
+    main{background:#9be39b;padding:16px;margin-bottom:16px;}
+    .section{background:#fff3b0;padding:12px;margin-bottom:12px;border-radius:6px;}
+    .three-col{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+    .card{background:#c7ecf6;padding:16px;border-radius:6px;text-align:center;}
+    .section2-inner{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+    .form-box{background:#ffd0df;padding:12px;border-radius:8px;}
+    input{width:100%;padding:8px;margin-top:6px;border-radius:6px;border:1px solid #ccc;}
+    button{margin-top:10px;padding:10px;width:100%;background:#154b6e;color:#ffffff8a;border:none;border-radius:6px;}
+    .message{display:none;margin-top:10px;padding:8px;border-radius:6px;}
+    .success{background:#e6fff0;color:#0b6a36;}
+    .error{background:#ffecec;color:#8b1a2a;}
+    footer{background:#ffc4d0;padding:16px;text-align:center;border-radius:6px;}
+    @media  (max-width:900px){.three-col{grid-template-columns:1fr}.section2-inner{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="page-frame">
+    <header><nav><a href="SECTION1">Accueil</a><a href="SECTION2">Contactez-moi</a></nav></header>
+    <main>
+      <section id="section1" class="section">
+        <h2>Section 1</h2>
+        <div class="three-col">
+          <div class="card">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore tempore omnis impedit aliquid repellat voluptatum totam nulla modi eveniet aperiam natus esse sapiente laudantium ratione perspiciatis rem veniam minus hic, doloremque, reiciendis ipsa officiis. Fugiat quam eos aliquam, nam animi quia voluptate, aut placeat, non perspiciatis itaque. Saepe, enim omnis.</div>
+          <div class="card">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iste tenetur a iusto pariatur saepe accusamus, ullam in culpa corporis sapiente aperiam deleniti omnis doloremque architecto qui quod quibusdam eius natus.</div>
+          <div class="card">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quidem. Quisquam, quidem. Quisquam, quidem. Quisquam, quidem. Quisquam, quidem. Quisquam, quidem. Quisquam, quidem. Quisquam, quidem.</div>
+        </div>
+      </section>
+
+      <section id="section2" class="section">
+        <h2>Section 2</h2>
+        <div class="section2-inner">
+          <div class="image-box"><img src="https://picsum.photos/200/300" alt="Image aléatoire"></div>
+          <div>
+            <form id="contactForm" class="form-box" novalidate>
+              <label>Nom<input id="nom" type="text" placeholder="Votre nom"></label>
+              <label>Email<input id="email" type="email" placeholder="exemple@domaine.com"></label>
+              <button type="submit">Validez</button>
+              <div id="formMessage" class="message"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>Page web faite par &lt;<strong>EVRARD 
+AHOUNOU</strong>&gt; 2025-2027
+    </footer>
+  </div>
+</body>
+</html>
